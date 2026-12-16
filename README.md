@@ -62,8 +62,8 @@ unset KEY_PASS
 
 ## 支持悦己
 
-如果「悦己」对你有帮助，欢迎用微信扫码打赏，支持后续开发与维护。感谢你的支持！
+如果「悦己」对你有帮助，欢迎用微信或支付宝扫码打赏，支持后续开发与维护。感谢你的支持！
 
 <p align="center">
-  <img src="www/tip.png" width="280" alt="悦己微信打赏二维码">
+  <img src="docs/support.jpg" width="560" alt="悦己打赏二维码，左侧微信，右侧支付宝">
 </p>
