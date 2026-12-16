@@ -1,10 +1,10 @@
-# 悦已
+# 悦己
 
 《思维机器》中文精读应用，收录全书总结、引言与 23 章解析、黄仁勋的人生与财富曲线、英伟达发展历程和管理战略。支持连续阅读、搜索、收藏、划线、批注与 Markdown 导出。
 
 **[下载 Android 安装包](https://github.com/spinor001/yueyi/releases/download/v1.0.0/ThinkingMachine.apk)**　·　**[打开手机网页版](https://thinking-machine-reader-zh8.duskyhymn8.chatgpt.site/)**　·　[查看发布记录](https://github.com/spinor001/yueyi/releases)
 
-「悦已」是项目名。当前版本安装后，桌面图标名称为「思维机器」。使用应用无需下载源码或配置开发环境。
+「悦己」是项目名。当前版本安装后，桌面图标名称为「思维机器」。使用应用无需下载源码或配置开发环境。
 
 ## 安装方式
 
@@ -22,7 +22,7 @@
 
 iOS 和 iPadOS 使用可安装的网页应用（PWA），无需 APK 或 App Store。
 
-1. 用 **Safari** 打开[悦已在线版](https://thinking-machine-reader-zh8.duskyhymn8.chatgpt.site/)。如果在微信等应用内打开，请先切换到 Safari。
+1. 用 **Safari** 打开[悦己在线版](https://thinking-machine-reader-zh8.duskyhymn8.chatgpt.site/)。如果在微信等应用内打开，请先切换到 Safari。
 2. 轻点「分享」，选择「添加到主屏幕」。如有「作为网页 App 打开」选项，请保持开启，然后点「添加」。
 3. 回到主屏幕，联网启动「思维机器」让资源完成缓存。首次离线使用前，可断网重新打开确认。系统清理缓存后需再次联网加载。
 
@@ -60,10 +60,10 @@ unset KEY_PASS
 
 输出为 `ThinkingMachine.apk`。更新已安装的发行版需要使用相同签名并递增版本号。个人测试密钥构建的包不能覆盖原签名版本。
 
-## 支持悦已
+## 支持悦己
 
-如果「悦已」对你有帮助，欢迎用微信扫码打赏，支持后续开发与维护。感谢你的支持！
+如果「悦己」对你有帮助，欢迎用微信扫码打赏，支持后续开发与维护。感谢你的支持！
 
 <p align="center">
-  <img src="www/tip.png" width="280" alt="悦已微信打赏二维码">
+  <img src="www/tip.png" width="280" alt="悦己微信打赏二维码">
 </p>
