@@ -2,7 +2,7 @@
 
 《思维机器》中文精读应用，收录全书总结、引言与 23 章解析、黄仁勋的人生与财富曲线、英伟达发展历程和管理战略。支持连续阅读、搜索、收藏、划线、批注与 Markdown 导出。
 
-**[下载 Android 安装包](https://github.com/spinor001/yueyi/releases/download/v1.0.0/ThinkingMachine.apk)**　·　**[打开手机网页版](https://thinking-machine-reader-zh8.duskyhymn8.chatgpt.site/)**　·　[查看发布记录](https://github.com/spinor001/yueyi/releases)
+**[下载 Android 安装包](https://github.com/spinor001/yueji/releases/download/v1.0.0/ThinkingMachine.apk)**　·　**[打开手机网页版](https://thinking-machine-reader-zh8.duskyhymn8.chatgpt.site/)**　·　[查看发布记录](https://github.com/spinor001/yueji/releases)
 
 「悦己」是项目名。当前版本安装后，桌面图标名称为「思维机器」。使用应用无需下载源码或配置开发环境。
 
@@ -12,11 +12,11 @@
 
 适用于 Android 8.0 及以上，建议使用更新版 Android System WebView。已在 Android 15 模拟器上验证安装与启动。
 
-1. 用手机浏览器登录有仓库访问权限的 GitHub 账号。点击上方 **下载 Android 安装包**，或在 [v1.0.0 的 Assets](https://github.com/spinor001/yueyi/releases/tag/v1.0.0) 中选择 `ThinkingMachine.apk`。两个 Source code 压缩包仅供开发者使用。
+1. 无需登录 GitHub。点击上方 **下载 Android 安装包**，或在 [v1.0.0 的 Assets](https://github.com/spinor001/yueji/releases/tag/v1.0.0) 中选择 `ThinkingMachine.apk`。两个 Source code 压缩包仅供开发者使用。
 2. 下载完成后，从「文件」的「下载」目录打开 APK。若系统提示安装权限，确认来源后按系统提示允许本次使用的浏览器或文件管理器安装，完成后可关闭该权限。
 3. 点击「安装」，完成后打开「思维机器」。内容已内置，首次打开即可离线阅读。
 
-如果没有仓库访问权限，或设备不允许安装 APK，可用 Chrome 打开[公开网站](https://thinking-machine-reader-zh8.duskyhymn8.chatgpt.site/)，点击「安装应用」或从浏览器菜单选择「安装应用」「添加到主屏幕」。
+如果设备不允许安装 APK，可用 Chrome 打开[公开网站](https://thinking-machine-reader-zh8.duskyhymn8.chatgpt.site/)，点击「安装应用」或从浏览器菜单选择「安装应用」「添加到主屏幕」。
 
 ### iPhone 和 iPad
 
