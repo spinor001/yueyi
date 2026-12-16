@@ -1,0 +1,61 @@
+# 悦已
+
+《思维机器》中文精读应用，收录全书总结、引言与 23 章解析、黄仁勋的人生与财富曲线、英伟达发展历程和管理战略。支持连续阅读、搜索、收藏、划线、批注与 Markdown 导出。
+
+**[下载 Android 安装包](https://github.com/spinor001/yueyi/releases/download/v1.0.0/ThinkingMachine.apk)**　·　**[打开手机网页版](https://thinking-machine-reader-zh8.duskyhymn8.chatgpt.site/)**　·　[查看发布记录](https://github.com/spinor001/yueyi/releases)
+
+「悦已」是项目名。当前版本安装后，桌面图标名称为「思维机器」。使用应用无需下载源码或配置开发环境。
+
+## 安装方式
+
+### Android 手机和平板
+
+适用于 Android 8.0 及以上，建议使用更新版 Android System WebView。已在 Android 15 模拟器上验证安装与启动。
+
+1. 用手机浏览器登录有仓库访问权限的 GitHub 账号。点击上方 **下载 Android 安装包**，或在 [v1.0.0 的 Assets](https://github.com/spinor001/yueyi/releases/tag/v1.0.0) 中选择 `ThinkingMachine.apk`。两个 Source code 压缩包仅供开发者使用。
+2. 下载完成后，从「文件」的「下载」目录打开 APK。若系统提示安装权限，确认来源后按系统提示允许本次使用的浏览器或文件管理器安装，完成后可关闭该权限。
+3. 点击「安装」，完成后打开「思维机器」。内容已内置，首次打开即可离线阅读。
+
+如果没有仓库访问权限，或设备不允许安装 APK，可用 Chrome 打开[公开网站](https://thinking-machine-reader-zh8.duskyhymn8.chatgpt.site/)，点击「安装应用」或从浏览器菜单选择「安装应用」「添加到主屏幕」。
+
+### iPhone 和 iPad
+
+iOS 和 iPadOS 使用可安装的网页应用（PWA），无需 APK 或 App Store。
+
+1. 用 **Safari** 打开[悦已在线版](https://thinking-machine-reader-zh8.duskyhymn8.chatgpt.site/)。如果在微信等应用内打开，请先切换到 Safari。
+2. 轻点「分享」，选择「添加到主屏幕」。如有「作为网页 App 打开」选项，请保持开启，然后点「添加」。
+3. 回到主屏幕，联网启动「思维机器」让资源完成缓存。首次离线使用前，可断网重新打开确认。系统清理缓存后需再次联网加载。
+
+### 其他设备
+
+在浏览器中打开[在线版](https://thinking-machine-reader-zh8.duskyhymn8.chatgpt.site/)。浏览器支持安装时可通过菜单安装，否则可以直接在线阅读。外部参考链接需要网络连接。
+
+## 阅读与备份
+
+- 打开「逐章精读」可连续滚动。安装版顶部「目录」可直接定位章节。
+- 选中正文，点击「划线」或「写笔记」。在「读书笔记」中可以查看、编辑或跳回原文。
+- 在「读书笔记」的「离线复习」下点击「下载 Markdown 笔记」，选择保存位置。APK、浏览器与主屏幕应用之间不会自动同步。卸载或清除应用数据前请先导出。导出的文件可直接阅读，暂不支持回导。
+
+<img src="preview.png" width="300" alt="思维机器安卓首页和底部导航">
+
+## 开发与校验
+
+`www/` 是共享网页及离线资源，`android/` 是 Android 外壳和图标。仓库不包含签名私钥、用户笔记或原书 PDF。
+
+在 Linux 上，把发行页中的 APK 和 SHA256SUMS 下载到同一目录，运行 `sha256sum -c SHA256SUMS` 可校验文件完整性。
+
+本地预览可在项目根目录执行 `python3 -m http.server 8000 --directory www`，打开 http://localhost:8000 。网页应用部署需使用 HTTPS，站点根目录对应 `www/`。更新离线资源时同步递增 `www/sw.js` 中的缓存版本。
+
+Android 构建使用 Linux、JDK 11、Android SDK Platform 35、Build Tools 35.0.0 和 zip。在 Bash 中设置好 ANDROID_HOME 后，使用自己的签名密钥构建。
+
+```bash
+export SIGNING_KEY="$HOME/reader.p12"
+# 仅首次生成个人测试密钥时运行下一行
+keytool -genkeypair -alias reader -keyalg RSA -keysize 3072 -validity 10000 -keystore "$SIGNING_KEY" -storetype PKCS12
+read -rsp "签名密码 " KEY_PASS
+export KEY_PASS
+./build.sh
+unset KEY_PASS
+```
+
+输出为 `ThinkingMachine.apk`。更新已安装的发行版需要使用相同签名并递增版本号。个人测试密钥构建的包不能覆盖原签名版本。
