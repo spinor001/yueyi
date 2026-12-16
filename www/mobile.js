@@ -1,5 +1,5 @@
 (()=>{
- const native=!!window.ReaderAndroid
+ const native=!!window.ReaderAndroid || !!window.webkit?.messageHandlers?.saveMarkdown
  const installed=native||window.navigator.standalone||matchMedia('(display-mode: standalone)').matches
  if(installed)document.documentElement.classList.add('installed')
  const install=document.getElementById('install'),setup=document.getElementById('setup'),status=document.getElementById('offline'),direct=document.getElementById('directInstall')

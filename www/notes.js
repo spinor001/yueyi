@@ -76,7 +76,7 @@ editor.querySelector('.cancel').onclick=()=>editor.close()
 editor.querySelector('.start').onclick=()=>saveClip({...editing,note:draft.value.trim()})
 function saveClip(c){
  const previous=clips.find(x=>x.view===c.view&&x.a===c.a&&x.start===c.start&&x.b===c.b&&x.end===c.end)
- const entry={id:crypto.randomUUID(),...previous,...c}
+ const entry={id:Array.from(crypto.getRandomValues(new Uint32Array(4))).join("-"),...previous,...c}
  persist([entry,...clips.filter(x=>x.id!==entry.id)])
  editor.close();clipBar.hidden=true;getSelection().removeAllRanges()
 }

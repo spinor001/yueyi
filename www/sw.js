@@ -1,4 +1,4 @@
-const version='thinking-reader-v4'
+const version='thinking-reader-v5'
 const assets=['./','style.css','app.js','data.js','notes.js','chip.js','tip.js','mobile.js','manifest.webmanifest','book.jpg','tip.png','icon180.png','icon192.png','icon512.png']
 self.addEventListener('install',event=>event.waitUntil((async()=>{
  const cache=await caches.open(version)

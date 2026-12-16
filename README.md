@@ -4,7 +4,7 @@
 
 **[下载 Android 安装包](https://github.com/spinor001/yueji/releases/download/v1.0.0/ThinkingMachine.apk)**　·　**[打开手机网页版](https://thinking-machine-reader-zh8.duskyhymn8.chatgpt.site/)**　·　[查看发布记录](https://github.com/spinor001/yueji/releases)
 
-「悦己」是项目名。当前版本安装后，桌面图标名称为「思维机器」。使用应用无需下载源码或配置开发环境。
+Android 和网页版的图标名称为「思维机器」，苹果原生工程的显示名称为「悦己」。
 
 ## 安装方式
 
@@ -20,11 +20,17 @@
 
 ### iPhone 和 iPad
 
-iOS 和 iPadOS 使用可安装的网页应用（PWA），无需 APK 或 App Store。
+**直接使用** · 通过 Safari 安装网页应用（PWA），无需下载 ZIP。
 
 1. 用 **Safari** 打开[悦己在线版](https://thinking-machine-reader-zh8.duskyhymn8.chatgpt.site/)。如果在微信等应用内打开，请先切换到 Safari。
 2. 轻点「分享」，选择「添加到主屏幕」。如有「作为网页 App 打开」选项，请保持开启，然后点「添加」。
 3. 回到主屏幕，联网启动「思维机器」让资源完成缓存。首次离线使用前，可断网重新打开确认。系统清理缓存后需再次联网加载。
+
+**苹果原生工程** · 面向开发者，适配 iOS 16 和 iPadOS 16 及以上。支持离线阅读、横竖屏和系统分享导出。以下 ZIP 需要编译，尚未签名或经过苹果设备验证。
+
+- [iPhone 与 iPad 通用 Xcode 工程](https://github.com/spinor001/yueji/releases/download/v1.0.0/Yueji-iPhone-iPad-Xcode.zip)
+- [iPad Swift Playgrounds 工程](https://github.com/spinor001/yueji/releases/download/v1.0.0/Yueji-iPad.swiftpm.zip)
+- [编译、签名与真机运行步骤](apple/README.md)
 
 ### 其他设备
 

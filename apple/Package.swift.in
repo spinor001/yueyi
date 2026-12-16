@@ -1,0 +1,24 @@
+// swift-tools-version: 5.7
+import PackageDescription
+import AppleProductTypes
+
+let package = Package(
+    name: "Yueji",
+    platforms: [.iOS("16.0")],
+    products: [
+        .iOSApplication(
+            name: "悦己",
+            targets: ["AppModule"],
+            bundleIdentifier: "site.thinkingmachine.yueji",
+            displayVersion: "1.0.0",
+            bundleVersion: "1",
+            appIcon: .asset("AppIcon"),
+            accentColor: .presetColor(.green),
+            supportedDeviceFamilies: [.phone, .pad],
+            supportedInterfaceOrientations: [.portrait, .landscapeLeft, .landscapeRight, .portraitUpsideDown(.when(deviceFamilies: [.pad]))]
+        )
+    ],
+    targets: [
+        .executableTarget(name: "AppModule", path: ".", resources: [.copy("www"), .process("Assets.xcassets")])
+    ]
+)
